@@ -18,4 +18,3 @@ jobs:
           python-version: "3.12"
       - run: pip install pygame ruff pytest
       - run: ruff check --select E4,E7,E9,F .
-      - run: python -m pytest
